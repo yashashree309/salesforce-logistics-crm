@@ -38,6 +38,14 @@ One Salesforce CRM where leads are scored and assigned automatically, delayed sh
 ## Tech stack
 Salesforce (Sales Cloud, Service Cloud, Experience Cloud), Apex, SOQL, Lightning Web Components, Flow, Reports and Dashboards, GitHub
 
+## DevOps (CI)
+
+A GitHub Actions workflow (`.github/workflows/ci.yml`) runs on every push. It logs in to the
+Salesforce org with the Salesforce CLI, validates the deployment of the `force-app` source
+(dry run), and runs the Apex test classes. The org login is stored as a GitHub secret.
+
+![CI pipeline](screenshots/11-ci-pipeline.png)
+
 ## Screenshots
 
 **Dashboard**
